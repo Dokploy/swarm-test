@@ -12,7 +12,7 @@ const delay = ms => new Promise(resolve => setTimeout(resolve, ms));
 
   // Definir las rutas después del delay
   app.get('/', (req, res) => {
-    res.send('login v3');
+    res.send('login v4');
   });
 
   app.get('/health', (req, res) => {
