@@ -12,7 +12,7 @@ const delay = ms => new Promise(resolve => setTimeout(resolve, ms));
 
   // Definir las rutas después del delay
   app.get('/', (req, res) => {
-    res.send('fork main v1');
+    res.send('only fork v1');
   });
 
   app.get('/health', (req, res) => {
